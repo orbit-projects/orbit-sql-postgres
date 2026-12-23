@@ -70,7 +70,7 @@ class PostgresPlugin(Plugin):
         """Run a read-only connectivity query and close all temporary pool resources."""
         async with self._database() as database:
             await database.fetch_one("SELECT 1")
-        return ControlResult("PostgreSQL database is reachable.")
+        return ControlResult(summary="PostgreSQL database is reachable.")
 
 
 __all__ = ["PostgresPlugin"]
