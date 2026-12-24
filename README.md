@@ -7,9 +7,10 @@ The adapter and `SQLAdapterRegistry` work without Core. `PostgresPlugin` is an o
 integration imported from `orbit_sql_postgres.plugin` and installed with the `[core]` extra.
 
 ```bash
-pip install orbit-data orbit-sql orbit-sql-postgres
-# Add the Core lifecycle plugin only when the application uses it:
-pip install 'orbit-sql-postgres[core]'
+# Run from the Orbit workspace root after checking out these sibling repositories.
+python -m pip install -e ./orbit-data -e ./orbit-sql -e ./orbit-sql-postgres
+# For the Core lifecycle plugin, install Core and the optional extra too:
+python -m pip install -e ./orbit-core -e ./orbit-data -e ./orbit-sql -e './orbit-sql-postgres[core]'
 ```
 
 Configure its typed `PostgresConfig` from a managed secret source. For explicit application-managed
