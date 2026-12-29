@@ -4,6 +4,7 @@ Notable changes to `orbit-sql-postgres` are recorded here.
 
 ## Unreleased
 
+- Remove workspace install commands and source-tree file listings from public documentation.
 - Initial release notes for the async PostgreSQL adapter, including pooled SQL access, explicit
   transaction ownership, bounded shutdown, and provider error mapping.
 - Documented optional read-only replica routing, TLS defaults, and the unknown outcome possible when
