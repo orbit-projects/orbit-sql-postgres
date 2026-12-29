@@ -112,16 +112,6 @@ The following dependency declarations come from the checked-in manifests. Option
 
 Declared dependencies do not mean that optional providers or services are bundled with this package.
 
-## Implementation layout
-
-Representative implementation files in this checkout:
-
-- `src/orbit_sql_postgres/__init__.py`
-- `src/orbit_sql_postgres/adapter.py`
-- `src/orbit_sql_postgres/config.py`
-- `src/orbit_sql_postgres/database.py`
-- `src/orbit_sql_postgres/plugin.py`
-
 ## Public contract and scope
 
 The README does not contain a separately headed architecture section. Its responsibility statement above and the public source files define the implemented scope; this guide adds no behavior beyond that description.

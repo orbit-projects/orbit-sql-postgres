@@ -6,12 +6,8 @@ repositories. Core does not define the SQL contract, depend on this package, or 
 The adapter and `SQLAdapterRegistry` work without Core. `PostgresPlugin` is an optional Core
 integration imported from `orbit_sql_postgres.plugin` and installed with the `[core]` extra.
 
-```bash
-# Run from the Orbit workspace root after checking out these sibling repositories.
-python -m pip install -e ./orbit-data -e ./orbit-sql -e ./orbit-sql-postgres
-# For the Core lifecycle plugin, install Core and the optional extra too:
-python -m pip install -e ./orbit-core -e ./orbit-data -e ./orbit-sql -e './orbit-sql-postgres[core]'
-```
+Install this adapter with Orbit Data and Orbit SQL from the package sources configured for your
+application. Add the `core` extra when using its Core lifecycle plugin.
 
 Configure its typed `PostgresConfig` from a managed secret source. For explicit application-managed
 connections, register `PostgresAdapter` with `SQLAdapterRegistry` and close the returned database
@@ -106,7 +102,7 @@ finally:
 
 ```
 
-With Orbit CLI installed in the local workspace, the registered plugin exposes **Check PostgreSQL
+With Orbit CLI installed, the registered plugin exposes **Check PostgreSQL
 database**. This read-only action runs SELECT 1 using a short-lived pool and closes that pool
 before returning. It never prints the DSN or driver error text.
 
